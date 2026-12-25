@@ -1,0 +1,14 @@
+{
+  "id": "design-tokens",
+  "name": "Design Tokens & Motion Curve",
+  "category": "Foundations",
+  "tagline": "The small set of decisions that keeps every surface consistent.",
+  "description": "Magic Hand's visual language is carried by a handful of tokens: warm paper and ink, translucent surface rgb channels, a green live state, amber warn / red error, the yellow highlight ring, and one shared easing curve — cubic-bezier(0.22, 1, 0.36, 1) stored as --archive-ease.",
+  "tags": ["tokens", "theme", "motion", "color", "easing"],
+  "tokens": ["--paper", "--ink", "--surface-rgb", "--highlight", "--live", "--warn", "--error", "--archive-ease"],
+  "source": "src/styles.css · src/theme.css",
+  "notes": [
+    "Light mode uses warm paper #fff with near-black ink #111110; dark mode swaps to #000 paper and #f2efe7 ink.",
+    "Use --archive-ease for every interactive transition; reduced-motion disables these transitions in the app."
+  ]
+}

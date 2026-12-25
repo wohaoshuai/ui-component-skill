@@ -1,0 +1,14 @@
+{
+  "id": "focus-detail-sheet",
+  "name": "Focus Reading Sheet",
+  "category": "Overlays",
+  "tagline": "A calm reading surface that morphs out of a board card.",
+  "description": "Clicking a card opens this paper reading sheet: a quiet top bar with session context and Copy / Close, a strong display title, status + timing pills, and a roomy single-column body at the 130% reading scale. Content slides in 14px from the right on --archive-ease while the board behind blurs.",
+  "tags": ["overlay", "reading", "focus", "typography", "morph"],
+  "tokens": ["--surface", "--ink", "--ink-rgb", "--archive-ease", "--highlight"],
+  "source": "src/components/FocusOverlay.tsx · src/styles.css · src/focus-result.css",
+  "notes": [
+    "The sheet enters with left/top/width/height + border-radius transitions on --archive-ease, so the card appears to grow into the reader.",
+    "The top bar keeps context compact: session name, task chip and relative time on the left; Copy and Close on the right."
+  ]
+}

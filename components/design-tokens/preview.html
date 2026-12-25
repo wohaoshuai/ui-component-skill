@@ -1,0 +1,26 @@
+<div class="tokens-demo">
+  <div class="tokens-grid">
+    <div class="token-card"><span class="swatch sw-ink"></span><span class="token-name">Ink</span><code>#111110</code></div>
+    <div class="token-card"><span class="swatch sw-paper"></span><span class="token-name">Paper</span><code>#ffffff</code></div>
+    <div class="token-card"><span class="swatch sw-surface"></span><span class="token-name">Surface</span><code>255 255 255</code></div>
+    <div class="token-card"><span class="swatch sw-highlight"></span><span class="token-name">Highlight</span><code>#e8b400</code></div>
+    <div class="token-card"><span class="swatch sw-live"></span><span class="token-name">Live</span><code>#318f5a</code></div>
+    <div class="token-card"><span class="swatch sw-warn"></span><span class="token-name">Warn</span><code>#a3500a</code></div>
+  </div>
+  <div class="motion-card">
+    <div class="motion-head">
+      <span class="motion-title">Motion curve</span>
+      <code>--archive-ease · cubic-bezier(.22, 1, .36, 1)</code>
+    </div>
+    <div class="curve-wrap">
+      <svg viewBox="0 0 260 62" preserveAspectRatio="none" aria-hidden="true">
+        <path class="curve-grid" d="M 1 61 H 259 M 1 1 H 259 M 1 61 V 1 M 259 61 V 1" />
+        <path class="curve-ease" d="M 1 61 C 58 61 57 1 259 1" />
+        <circle class="curve-dot" r="2.6">
+          <animateMotion dur="2.6s" repeatCount="indefinite" path="M 1 61 C 58 61 57 1 259 1" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" />
+        </circle>
+      </svg>
+    </div>
+    <div class="motion-track"><span class="motion-runner"></span></div>
+  </div>
+</div>

@@ -1,0 +1,14 @@
+{
+  "id": "topbar-glass-controls",
+  "name": "Topbar Glass Controls",
+  "category": "Navigation",
+  "tagline": "Floating glass pills for status, navigation and text size.",
+  "description": "Magic Hand's topbar is not a solid strip: it is a transparent overlay whose functional controls float in glass capsules. Status dots, activity counts, external links and the Aa text-size stepper share one quiet 13px rhythm, leaving the rest of the canvas open.",
+  "tags": ["topbar", "glass", "controls", "status", "navigation"],
+  "tokens": ["--surface-rgb", "--ink-rgb", "--archive-ease", "--live", "--highlight"],
+  "source": "src/components/TopBar.tsx · src/components/TextSizeControl.tsx · src/styles.css",
+  "notes": [
+    "Only functional controls live in the bar; brand and legend are intentionally absent from the Magic Hand canvas topbar.",
+    "Glass surfaces use rgb(var(--surface-rgb) / .72–.88) with backdrop-filter to stay legible over cards and links."
+  ]
+}

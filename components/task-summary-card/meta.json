@@ -1,0 +1,14 @@
+{
+  "id": "task-summary-card",
+  "name": "Task Summary Card",
+  "category": "Cards",
+  "tagline": "Compact paper plate for one prompt, status and result.",
+  "description": "The workhorse plate of the Magic Hand board. A hairline paper card carries an ordinal + status pill, a two-line prompt and a quiet footer for live activity or result summary. Hover lifts the card 2px on --archive-ease; keyboard focus adds the 1.5px yellow highlight ring.",
+  "tags": ["card", "status", "hover-lift", "focus-ring"],
+  "tokens": ["--surface-rgb", "--ink-rgb", "--node-radius", "--archive-ease", "--highlight", "--live"],
+  "source": "src/components/TaskSummary.tsx · src/styles.css · src/card-navigation.css",
+  "notes": [
+    "Hover lift is transform-only on the card button so the size container never repaints text.",
+    "Focus ring is box-shadow: 2.5px paper gap + 4px --highlight, preserving a crisp 1.5px stroke."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "prompt-composer",
+  "name": "Prompt Composer",
+  "category": "Input",
+  "tagline": "A quiet prompt pill that opens into a focused workspace.",
+  "description": "The Magic Hand composer stays visually quiet until engaged: a 20px glass form with circular plus/attach controls, a single-line textarea and a solid send button. On focus it expands its border and shadow, revealing the inherited-session mode chip and keyboard hint.",
+  "tags": ["composer", "input", "glass", "prompt"],
+  "tokens": ["--surface-rgb", "--ink-rgb", "--archive-ease", "--primary", "--on-primary"],
+  "source": "src/components/Composer.tsx · src/styles.css",
+  "notes": [
+    "Width is capped at 760px on the main canvas; the composer floats 24px above the bottom edge.",
+    "Buttons use 34px circles and 0.2s transform transitions on --archive-ease."
+  ]
+}

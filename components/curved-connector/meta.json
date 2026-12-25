@@ -1,0 +1,14 @@
+{
+  "id": "curved-connector",
+  "name": "Bloom Curved Connector",
+  "category": "Lines & Motion",
+  "tagline": "One 1px cubic bezier that grows from parent to child.",
+  "description": "Magic Hand's bloom link is a single cubic bezier with control points at 52% of the horizontal span, so it leaves the parent and arrives at the child vertically. Stroke opacity encodes relationship strength (cool / warm / hot), and the same path is re-bent by spring progress when a node opens.",
+  "tags": ["svg", "bezier", "bloom", "connector", "motion"],
+  "tokens": ["--archive-ease", "--ink-rgb", "--live-rgb"],
+  "source": "src/components/BloomLink.tsx · src/lib/motion.ts · src/styles.css",
+  "notes": [
+    "bloomLinkPath keeps a single S-bend for any distance: c1 = source.x + dx * 0.52, c2 = target.x - dx * 0.52.",
+    "vector-effect: non-scaling-stroke keeps the line at exactly 1px at every canvas scale."
+  ]
+}

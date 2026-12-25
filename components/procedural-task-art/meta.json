@@ -1,0 +1,14 @@
+{
+  "id": "procedural-task-art",
+  "name": "Procedural Task Art",
+  "category": "Illustration",
+  "tagline": "Seeded paper covers that make every task instantly recognisable.",
+  "description": "Magic Hand generates a stable archival cover for each task from its id, without any external artwork. Eight restrained paper palettes and six geometric SVG layouts repeat dots, concentric rings, rules and markers; the full cover appears in Focus while board cards keep just the paper tint.",
+  "tags": ["illustration", "seed", "paper", "palette", "svg"],
+  "tokens": ["--ink-rgb", "--archive-ease"],
+  "source": "src/components/TaskArt.tsx · src/task-art.css",
+  "notes": [
+    "Palette and layout are deterministic from the task id, so a task keeps the same cover across reloads and devices.",
+    "Board cards hide the decorative SVG and show only the selected paper tint, keeping large trees light."
+  ]
+}
